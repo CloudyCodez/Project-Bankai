@@ -2,7 +2,7 @@
 
 Cloud's local test server for BLEACH Mirrors High. The Android Hub runs the server on your phone and manages vanilla and custom profiles.
 
-## Current build: Hub 0.2.3
+## Current build: Hub 0.2.4
 
 - Persistent story sessions, scenarios, battles, map progress and rewards. Recovered data covers 10 chapters, 30 maps, 490 nodes and 630 battle definitions.
 - Summons, duplicate Souls, leveling, grade promotion, Arts rerolls, bonds, reconnaissance, shops, exchanges and My Room handlers.
