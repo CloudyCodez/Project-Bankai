@@ -1,0 +1,16 @@
+runtime/
+assets/
+client/
+research/
+output/
+build/
+**/build/
+**/.gradle/
+**/__pycache__/
+*.sqlite*
+*.jks
+*.keystore
+*.key
+*.pem
+*.log
+local.properties

@@ -1,0 +1,5 @@
+# Mobile 1.0.4 data integration
+
+Recovered all 212 gameplay master tables from the owner's official mobile cache and retained original APK splits under research/update-1.0.4/client. Existing master files are backed up under previous-master. New groups 101503 (Shinji) and 102802 (Gin) are granted as all four rarities in both modes at their native maximum SoulRank threshold. The per-user grant ledger prevents repeat additions. Level and grade are unchanged.
+
+93 server tests pass. Hub 0.2.3 packages the new tables and updated Addressables catalog. 38 previously missing live bundle directories were copied to the private phone cache. Official APK inputs remain preserved separately. Private game executable remains the earlier patched build; porting its native patches to official 1.0.4 is not complete. Roster display, new skills, animation and asset compatibility require phone verification before declaring the new units playable.

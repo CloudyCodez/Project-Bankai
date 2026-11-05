@@ -1,0 +1,127 @@
+{
+  "5394": {
+    "name": "GetSubscriptionStatus",
+    "suffix": "80",
+    "reason": "Local accounts have no paid subscriptions"
+  },
+  "4136": {
+    "name": "GetPartyInfoList",
+    "suffix": "80",
+    "reason": "New local account has no saved party formations yet"
+  },
+  "4112": {
+    "name": "GetUserExpItem",
+    "suffix": "80",
+    "reason": "Fresh local account has no earned items in this category"
+  },
+  "4113": {
+    "name": "GetUserGradePromotionItem",
+    "suffix": "80",
+    "reason": "Fresh local account has no earned items in this category"
+  },
+  "4119": {
+    "name": "GetUserMultiSoul",
+    "suffix": "80",
+    "reason": "Fresh local account has no earned items in this category"
+  },
+  "4121": {
+    "name": "GetUserArtsAbilityItem",
+    "suffix": "80",
+    "reason": "Fresh local account has no earned items in this category"
+  },
+  "4128": {
+    "name": "GetArtsList",
+    "suffix": "80",
+    "reason": "Fresh local account has no earned items in this category"
+  },
+  "4129": {
+    "name": "GetAbilityList",
+    "suffix": "80",
+    "reason": "Fresh local account has no earned items in this category"
+  },
+  "4134": {
+    "name": "GetUserMapItem",
+    "suffix": "80",
+    "reason": "Fresh local account has no earned items in this category"
+  },
+  "4114": {
+    "name": "GetUserSoul",
+    "suffix": "01000000af0000000100000080",
+    "reason": "First native page for a fresh account, before story acquisition"
+  },
+  "4116": {
+    "name": "GetItemPackList",
+    "suffix": "01000000af0000000100000080",
+    "reason": "First native page for a fresh account, before story acquisition"
+  },
+  "4118": {
+    "name": "GetUserCharacter",
+    "suffix": "01000000af0000000100000080",
+    "reason": "First native page for a fresh account, before story acquisition"
+  },
+  "4132": {
+    "name": "GetArchiveItemList",
+    "suffix": "01000000af0000000100000080",
+    "reason": "First native page for a fresh account, before story acquisition"
+  },
+  "4137": {
+    "name": "GetSelectPackList",
+    "suffix": "01000000af0000000100000080",
+    "reason": "First native page for a fresh account, before story acquisition"
+  },
+  "4145": {
+    "name": "GetUserFurnitureItem",
+    "suffix": "01000000af0000000100000080",
+    "reason": "First native page for a fresh account, before story acquisition"
+  },
+  "4883": {
+    "name": "GetSwordInfo",
+    "suffix": "80808000000000000000000000000000000000a06fa6350000000000000000000000000000000040f6a73500000000000000000000000000000000e07ca935000000000000000000000000000000006807ab3500000000000000000000000000000000208aac35000000000000000000000000000000008003ab3500000000000000000000000000000000c010ae3500000000000000000000000000000000",
+    "reason": "Recovered native starter sword appearance before character creation"
+  },
+  "4131": {
+    "name": "GetSwordCustomizeItem",
+    "suffix": "01000000af00000001000000b8a06fa635ffffffffffffffffa16fa635ffffffffffffffffa26fa635ffffffffffffffffa36fa635ffffffffffffffffa46fa635ffffffffffffffffa66fa635ffffffffffffffffa76fa635ffffffffffffffff40f6a735ffffffffffffffff41f6a735ffffffffffffffff42f6a735ffffffffffffffff43f6a735ffffffffffffffff44f6a735ffffffffffffffff46f6a735ffffffffffffffff47f6a735ffffffffffffffffe07ca935ffffffffffffffffe17ca935ffffffffffffffffe27ca935ffffffffffffffffe37ca935ffffffffffffffffe47ca935ffffffffffffffffe77ca935ffffffffffffffff8003ab35ffffffffffffffff8103ab35ffffffffffffffff8203ab35ffffffffffffffff8303ab35ffffffffffffffff8503ab35ffffffffffffffff6807ab35ffffffffffffffff6a07ab35ffffffffffffffff6b07ab35ffffffffffffffff6d07ab35ffffffffffffffff6e07ab35ffffffffffffffff6f07ab35ffffffffffffffff7007ab35ffffffffffffffff7107ab35ffffffffffffffff7207ab35ffffffffffffffff7307ab35ffffffffffffffff7407ab35ffffffffffffffff7507ab35ffffffffffffffff7607ab35ffffffffffffffff7707ab35ffffffffffffffff7807ab35ffffffffffffffff7907ab35ffffffffffffffff500bab35ffffffffffffffff208aac35ffffffffffffffff218aac35ffffffffffffffff228aac35ffffffffffffffff238aac35ffffffffffffffff248aac35ffffffffffffffff258aac35ffffffffffffffffc010ae35ffffffffffffffffc210ae35ffffffffffffffffc310ae35ffffffffffffffffc410ae35ffffffffffffffffc510ae35ffffffffffffffffc610ae35ffffffffffffffffc710ae35ffffffffffffffffca10ae35ffffffffffffffff",
+    "reason": "Recovered default-available sword customization inventory"
+  },
+  "4148": {
+    "name": "GetUserTitle",
+    "suffix": "01000000af0000000100000080",
+    "reason": "Fresh account has no earned items yet"
+  },
+  "4149": {
+    "name": "GetQuestItem",
+    "suffix": "80",
+    "reason": "Fresh account has no earned items yet"
+  },
+  "4871": {
+    "name": "GetTacticsInfo",
+    "suffix": "0080",
+    "reason": "Fresh account before choosing avatar tactics"
+  },
+  "4873": {
+    "name": "GetBondLevelList",
+    "suffix": "01000000af0000000100000080",
+    "reason": "New account has no accumulated character bonds; native paginated response"
+  },
+  "4153": {
+    "name": "GetUserStaminaRecoverItem",
+    "suffix": "80",
+    "reason": "Fresh local account has no stamina recovery consumables"
+  },
+  "5376": {
+    "name": "GetMedalShopItemList",
+    "suffix": "01000000af0000000100000080",
+    "reason": "No local medal exchange offers configured"
+  },
+  "4356": {
+    "name": "GetPersonalMessage",
+    "suffix": "ffffffffffffffff0000008080000000000000000000000000000000000000",
+    "reason": "Native HomeController uses messageId=-1 as no-message sentinel (VA 0x4a89a64)"
+  },
+  "4162": {
+    "name": "GetUserFreeTicket",
+    "suffix": "8181b2e60e01000000",
+    "reason": "Recovered free ticket at its native one-ticket cap for local testing"
+  }
+}
