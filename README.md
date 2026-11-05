@@ -14,9 +14,11 @@ Cloud's local test server for BLEACH Mirrors High. The Android Hub runs the serv
 
 ## Phone setup
 
-A complete tester installation requires Bankai-Hub.apk, Project-Bankai-Phone.apk and matching recovered assets. APKs alone are insufficient. Download both APKs from [GitHub Releases](https://github.com/CloudyCodez/Project-Bankai/releases/latest). This release does not include the full downloaded game cache or an automated asset installer. New tester installations still require matching recovered assets.
+Download and install **Bankai-Hub.apk** from the latest GitHub release. On first launch Hub downloads the matching client and opens Android's installation approval. If prompted, allow Bankai Hub to install apps, then approve the client installation.
 
-Install both APKs, open Hub, select a profile, press Start server, wait for Ready, then Launch game. Stop server shuts down the local service. Install updates over existing apps to preserve saves. The private game package is com.cloud.projectbankai; Hub is com.cloud.bankaihub.
+Hub then downloads, verifies and installs all 15 game asset parts automatically. Setup displays the current part and percentage. Interrupted downloads resume; successfully installed parts are retained. Once setup completes the local server starts and Launch game becomes available. The download is approximately 2.9 GB including the client; allow at least 4 GB of free phone storage for setup and extraction.
+
+No ADB connection or manual Android/data copying is required. Android's client-install confirmation is mandatory. Keep Hub open during setup; after cancellation or failure, press Start server to retry and resume. Close the game before running setup repairs. Existing profiles remain separate from the downloaded assets.
 
 ## Source
 

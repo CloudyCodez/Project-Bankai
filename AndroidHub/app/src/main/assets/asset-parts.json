@@ -1,0 +1,127 @@
+{
+  "version": "0.2.4",
+  "release": "https://github.com/CloudyCodez/Project-Bankai/releases/download/hub-v0.2.4/",
+  "parts": [
+    {
+      "index": 1,
+      "file": "Bankai-Assets-01-of-15.zip",
+      "bytes": 168402999,
+      "expanded": 168349181,
+      "sha256": "addb694444ed507d07561aa5b556b37fbcd9a54be3821c8ed48faa7d506d2630",
+      "files": 202
+    },
+    {
+      "index": 2,
+      "file": "Bankai-Assets-02-of-15.zip",
+      "bytes": 168402016,
+      "expanded": 168349178,
+      "sha256": "04410b473d366c1eca4571e04e1a1b0a9d8da108a0d0f096d14e2d589c501000",
+      "files": 199
+    },
+    {
+      "index": 3,
+      "file": "Bankai-Assets-03-of-15.zip",
+      "bytes": 168403013,
+      "expanded": 168349195,
+      "sha256": "f1eaf0df985633bb4bfe6fc9c565d2b8252ed96cfc1194d3e7ae53b3e83b05b7",
+      "files": 203
+    },
+    {
+      "index": 4,
+      "file": "Bankai-Assets-04-of-15.zip",
+      "bytes": 168402327,
+      "expanded": 168349177,
+      "sha256": "b9ddd7bd87554007977f1bb6908f58bbca6ce47ff0148004b20eb9ba77bfeb63",
+      "files": 199
+    },
+    {
+      "index": 5,
+      "file": "Bankai-Assets-05-of-15.zip",
+      "bytes": 168403063,
+      "expanded": 168349195,
+      "sha256": "b8861edf66f0c6050b127f0bf649daf73e878a4bdc6d9eded7ea28130d1c0551",
+      "files": 203
+    },
+    {
+      "index": 6,
+      "file": "Bankai-Assets-06-of-15.zip",
+      "bytes": 168409258,
+      "expanded": 168349192,
+      "sha256": "10e3f0eaaf90708500d671bd349a7a40134711e390820d451b3869081becbfac",
+      "files": 225
+    },
+    {
+      "index": 7,
+      "file": "Bankai-Assets-07-of-15.zip",
+      "bytes": 168405318,
+      "expanded": 168349192,
+      "sha256": "701b9d24b8dfa7c3dbeb23c7aebffe47001bd34695b49dc2df8af0b12092790b",
+      "files": 211
+    },
+    {
+      "index": 8,
+      "file": "Bankai-Assets-08-of-15.zip",
+      "bytes": 168403161,
+      "expanded": 168349195,
+      "sha256": "6acd38d0a3eb0b9a61821cc6c0eeaead452ba6f8f0a8128ad8b61fac3e7fb5d4",
+      "files": 203
+    },
+    {
+      "index": 9,
+      "file": "Bankai-Assets-09-of-15.zip",
+      "bytes": 168402946,
+      "expanded": 168349176,
+      "sha256": "8cbeb646d307be12bd20697bdb7cce698af117b7eca2444c4474083390bfec2a",
+      "files": 202
+    },
+    {
+      "index": 10,
+      "file": "Bankai-Assets-10-of-15.zip",
+      "bytes": 168408627,
+      "expanded": 168349181,
+      "sha256": "4ae264146ee7237c25c6194f8e7a4f3d4b5ca1fcc9bea02418602525e3817817",
+      "files": 224
+    },
+    {
+      "index": 11,
+      "file": "Bankai-Assets-11-of-15.zip",
+      "bytes": 168403272,
+      "expanded": 168349194,
+      "sha256": "8f4d530748bee9e11b8a2616774c2fcd8f6737e547f28cb022c06a1b6f6f34db",
+      "files": 203
+    },
+    {
+      "index": 12,
+      "file": "Bankai-Assets-12-of-15.zip",
+      "bytes": 168399436,
+      "expanded": 168349182,
+      "sha256": "47ec0629d045eb1550681c5b9f0f9cf88e6c2ca3f81707194e69e267e28fae9d",
+      "files": 188
+    },
+    {
+      "index": 13,
+      "file": "Bankai-Assets-13-of-15.zip",
+      "bytes": 168408935,
+      "expanded": 168349177,
+      "sha256": "5de687bdea3e1ee02dedfd4d6ef8c0c8b12d821d0bd9eaf4789606978f9999e5",
+      "files": 224
+    },
+    {
+      "index": 14,
+      "file": "Bankai-Assets-14-of-15.zip",
+      "bytes": 168399729,
+      "expanded": 168349179,
+      "sha256": "1698f3a74cb502ca77b49e823b6045319e08f1fe7f30811e1f703b4ddd90c442",
+      "files": 188
+    },
+    {
+      "index": 15,
+      "file": "Bankai-Assets-15-of-15.zip",
+      "bytes": 168402293,
+      "expanded": 168349187,
+      "sha256": "27c4405319cf98112a3852cba3329084cf2d0a95af7b5f201122b5b28a36a086",
+      "files": 200
+    }
+  ],
+  "expanded": 2525237781
+}
