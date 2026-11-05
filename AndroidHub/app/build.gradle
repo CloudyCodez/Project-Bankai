@@ -1,7 +1,7 @@
 plugins { id 'com.android.application'; id 'com.chaquo.python' }
 android {
  namespace 'com.cloud.bankaihub'; compileSdk 35; buildToolsVersion '36.0.0'
- defaultConfig { applicationId 'com.cloud.bankaihub'; minSdk 26; targetSdk 34; versionCode 6; versionName '0.2.4'; ndk { abiFilters 'arm64-v8a', 'x86_64' } }
+ defaultConfig { applicationId 'com.cloud.bankaihub'; minSdk 26; targetSdk 34; versionCode 7; versionName '0.2.5'; ndk { abiFilters 'arm64-v8a', 'x86_64' } }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
 chaquopy { defaultConfig { version '3.12'; buildPython 'C:/Users/conno/AppData/Local/Programs/Python/Python312/python.exe' } }
